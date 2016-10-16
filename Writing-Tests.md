@@ -1,5 +1,5 @@
 The Slingapp site features a testing framework that allows anyone to quickly run or add a new test. 
-The testing page can be accessed by going to ```testing.slingapp.net/testing```. 
+The testing page can be accessed by going to http://testing.slingapp.net/testing. 
 
 ##Directory
 Test scripts should be placed in the ```/testing/tests/``` directory.
