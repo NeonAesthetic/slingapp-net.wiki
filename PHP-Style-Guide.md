@@ -22,11 +22,20 @@ interpreted as described in [RFC 2119].
   *or* cause side-effects (e.g. generate output, change .ini settings, etc.)
   but SHOULD NOT do both.
 
+
 - Class names MUST be declared in `StudlyCaps`.
 
 - All constants MUST be declared in all upper case with underscore separators.
 
 - Method names MUST be declared in `camelCase`.
+
+
+#File Naming Conventions
+
+* Files that generate output or do work should be lowercase separated by underscores ("_")
+* Files that only define classes should be `StudlyCaps`.
+
+
 
 
 2. Files
