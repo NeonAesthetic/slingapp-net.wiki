@@ -33,7 +33,13 @@ interpreted as described in [RFC 2119].
 #File Naming Conventions
 
 * Files that generate output or do work should be lowercase separated by underscores ("_")
+
+`create_database.php`
+
 * Files that only define classes should be `StudlyCaps`.
+
+`Database.php`
+
 
 
 
