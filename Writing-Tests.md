@@ -6,12 +6,21 @@ Test scripts should be placed in the ```/testing/tests/``` directory.
 
 ##Structure
 Tests should include two directives:
-* ```testname:```
-* ```testdesc:```
+* ```Test Name:```
+* ```Description:```
 These should be placed in comments, so they do not affect code.
 
-Test name is the name of the test as it appears on the testing page, and testdesc is the description of the test.  
-In order for the directives to work, they must appear exactly as they do in the bulleted list.  There must be a colon after them.  
+`Test Name` is the name of the test as it appears on the testing page, and `Description: ` is the description of the test.  
+In order for the directives to work, they must appear exactly as they do in the bulleted list.  There must be a colon and a space after them.
+
+The specific regular expressions that the file looks for are: 
+```
+(?<=Test Name:) [a-zA-Z0-9 ]+?(?=\n|\r)
+    and
+(?<=Description:).+(?=\n|\r)
+```
+
+##Tests should attempt to not echo or print anything.  Use asserts instead.
 
 ###Asserts
 Make sure you use them.  Every test script is wrapped in a wrapper script that sets up the test environment correctly.  Asserts make testing easy. Use them and avoid echoing anything.  Look at the example code below for pointers.  
@@ -25,8 +34,8 @@ Create a function called ```cleanup()``` that does cleanup.  This function will 
 ```php
 <?php
 
-//testname: User GET POST
-//testdesc: Simulates an actual user running multiple POST and GET requests in order to make sure the public facing API works as intended.
+//Test Name: User GET POST
+//Description: Simulates an actual user running multiple POST and GET requests in order to make sure the public facing API works as intended.
 
 
 
