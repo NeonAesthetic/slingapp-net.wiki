@@ -17,8 +17,11 @@ Use the docker environment for development.  If a feature or piece of code works
 
 #Other Commands
 `docker attach sling` - Attaches to the container if you disconnect.
+
 `docker stop sling` - Stops the sling container.
+
 `docker rm sling` - Deletes the running sling container.  Useful if you want to rebuild it.
+
 `docker build -t sling-image .' - Builds an image from a Dockerfile in the current directory and names it sling-image.
 
  
