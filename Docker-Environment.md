@@ -28,7 +28,7 @@ Use the docker environment for development.  If a feature or piece of code works
 To make debugging the socket server easier, here's a guide on creating a script in the container that will restart the
 socket server and display the php_errors.log in kitematic. Every time a change is made in the socket server, run the script and the changes will take effect.
 
-**Windows Script Guide**
+**Windows Refresh Script Guide**
 
 1. Open Powershell and type `docker attach sling`
 2. Install Vim by typing this in powershell: `get-apt update; get-apt install vim`
