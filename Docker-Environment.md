@@ -24,4 +24,35 @@ Use the docker environment for development.  If a feature or piece of code works
 
 `docker build -t sling-image .` - Builds an image from a Dockerfile in the current directory and names it sling-image.
 
+#Scripts
+To make debugging the socket server easier, here's a guide on creating a script in the container that will restart the
+socket server and display the php_errors.log in kitematic. Every time a change is made in the socket server, run the script and the changes will take effect.
+
+**Windows Script Guide**
+
+1. Open Powershell and type "docker attach sling"
+2. Install Vim by typing this in powershell: "get-apt update; get-apt install vim"
+3. Goto the home directory ~/ and create a folder called scripts
+4. create file called "refresh" using vim
+   command: "vim refresh"
+
+paste the following script:
+
+----------------------------------------------------
+#!/bin/bash
+
+cd /var/www/sling; php manage.php websocket restart
+cd /var/www; tail -f php_errors.log
+
+----------------------------------------------------
+
+5. open the bashrc file using "vim ~/.bashrc"
+6. paste this line at the end of the file "export PATH=$PATH:~/scripts"
+7. Save and close .bashrc
+8. type "exec bash" in the terminal
+
+Now all you have to do is type "refresh" anywhere within the container and it will
+restart the socket server and display the php_error.log
+
+Note: to display errors in the php_error.log use the function "error_log(my_error_string)" in php.
  
