@@ -41,7 +41,7 @@ paste the following script:
 ----------------------------------------------------
 #!/bin/bash
 
-cd /var/www/sling; php manage.php websocket restart
+cd /var/www/sling; php manage.php websocket restart<br>
 cd /var/www; tail -f php_errors.log
 
 ----------------------------------------------------
