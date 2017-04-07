@@ -26,7 +26,7 @@ Use the docker environment for development.  If a feature or piece of code works
 
 #Scripts<br>
 
-**Refresh Script**
+**Refresh Script**<br>
 To make debugging the socket server easier, here's a guide on creating a script in the container that will restart the
 socket server and display the php_errors.log in kitematic. Every time a change is made in the socket server, run the script and the changes will take effect.
 
