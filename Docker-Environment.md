@@ -25,7 +25,7 @@ Use the docker environment for development.  If a feature or piece of code works
 `docker build -t sling-image .` - Builds an image from a Dockerfile in the current directory and names it sling-image.
 
 #Scripts
-To make debugging the socket server easier, here's a guide on creating a script in the container that will restart the
+`To make debugging the socket server easier, here's a guide on creating a script in the container that will restart the
 socket server and display the php_errors.log in kitematic. Every time a change is made in the socket server, run the script and the changes will take effect.
 
 **Windows Script Guide**
