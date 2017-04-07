@@ -15,7 +15,7 @@ Use the docker environment for development.  If a feature or piece of code works
 7. Change the volume to the base sling repo directory.
 
 
-#Other Commands
+#Other Commands<br>
 `docker attach sling` - Attaches to the container if you disconnect.
 
 `docker stop sling` - Stops the sling container.
