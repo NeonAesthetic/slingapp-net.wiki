@@ -49,7 +49,7 @@ cd /var/www; tail -f php_errors.log
 5. open the bashrc file using "vim ~/.bashrc"
 6. paste this line at the end of the file "export PATH=$PATH:~/scripts"
 7. Save and close .bashrc
-8. type "exec bash" in the terminal
+8. type "exec bash" in the terminal to restart bash
 
 Now all you have to do is type `refresh` anywhere within the container and it will
 restart the socket server and display the php_error.log
