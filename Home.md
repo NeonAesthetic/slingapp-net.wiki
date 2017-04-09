@@ -1,5 +1,7 @@
 # Helpful Resources
+[Developing Using the Docker Environment](https://github.com/NeonAesthetic/slingapp-net/wiki/Docker-Environment)
 
+[Sling API Documentation](https://github.com/NeonAesthetic/slingapp-net/wiki/API)
 
 # Tests
 [Test Format](https://github.com/NeonAesthetic/slingapp-net/wiki/Writing-Tests)
