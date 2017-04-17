@@ -1,10 +1,10 @@
 Use the docker environment for development.  If a feature or piece of code works in the sling docker container, then it will work on the server.  This is not otherwise the case with MAMP.
 
-#Requirements
+# Requirements
 * Get docker (https://www.docker.com/)
 * Get kitematic (https://kitematic.com/)
 
-#Setup
+# Setup
 1. Clone the slingapp repo to wherever or use your existing local repo.  
 2. Open a command prompt and navigate to the repo base directory ( the one with the README.md file )
 3. Run `docker build -t sling-image .` The dot is the location of the Dockerfile.
@@ -15,7 +15,7 @@ Use the docker environment for development.  If a feature or piece of code works
 7. Change the volume to the base sling repo directory.
 
 
-#Other Commands<br>
+# Other Commands<br>
 `docker attach sling` - Attaches to the container if you disconnect.
 
 `docker stop sling` - Stops the sling container.
@@ -24,7 +24,7 @@ Use the docker environment for development.  If a feature or piece of code works
 
 `docker build -t sling-image .` - Builds an image from a Dockerfile in the current directory and names it sling-image.
 
-#Scripts<br>
+# Scripts<br>
 
 **Refresh Script**<br>
 To make debugging the socket server easier, here's a guide on creating a script in the container that will restart the
